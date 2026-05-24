@@ -1,0 +1,173 @@
+{
+  "description": "Zones de peche artisanale de Madagascar — Donnees synthetiques BlueOcean 2035",
+  "source": "Donnees synthetiques generees pour le projet BlueOcean L2 SIO",
+  "date_generation": "2025-2026",
+  "zones": [
+    {
+      "id": 1,
+      "nom": "Zone Peche Est 1",
+      "latitude": -17.5000,
+      "longitude": 50.5000,
+      "cout_carburant_litres": 20,
+      "capture_attendue_kg": 85.0,
+      "especes_principales": ["Thon", "Espadon", "Merou"],
+      "saison_optimale": ["Avril", "Mai", "Juin", "Juillet"],
+      "profondeur_metres": 120,
+      "distance_port_toamasina_km": 78,
+      "disponible": true,
+      "historique_captures": [
+        {"mois": "Janvier", "kg_moyen": 75.0},
+        {"mois": "Fevrier", "kg_moyen": 80.0},
+        {"mois": "Mars", "kg_moyen": 85.0},
+        {"mois": "Avril", "kg_moyen": 95.0},
+        {"mois": "Mai", "kg_moyen": 100.0},
+        {"mois": "Juin", "kg_moyen": 90.0},
+        {"mois": "Juillet", "kg_moyen": 85.0},
+        {"mois": "Aout", "kg_moyen": 80.0},
+        {"mois": "Septembre", "kg_moyen": 75.0},
+        {"mois": "Octobre", "kg_moyen": 70.0},
+        {"mois": "Novembre", "kg_moyen": 72.0},
+        {"mois": "Decembre", "kg_moyen": 78.0}
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "Zone Peche Nord",
+      "latitude": -12.0000,
+      "longitude": 49.0000,
+      "cout_carburant_litres": 35,
+      "capture_attendue_kg": 140.0,
+      "especes_principales": ["Thon", "Capitaine", "Barracuda"],
+      "saison_optimale": ["Juin", "Juillet", "Aout", "Septembre"],
+      "profondeur_metres": 200,
+      "distance_port_mahajanga_km": 420,
+      "disponible": true,
+      "historique_captures": [
+        {"mois": "Janvier", "kg_moyen": 110.0},
+        {"mois": "Fevrier", "kg_moyen": 120.0},
+        {"mois": "Mars", "kg_moyen": 130.0},
+        {"mois": "Avril", "kg_moyen": 135.0},
+        {"mois": "Mai", "kg_moyen": 138.0},
+        {"mois": "Juin", "kg_moyen": 150.0},
+        {"mois": "Juillet", "kg_moyen": 155.0},
+        {"mois": "Aout", "kg_moyen": 148.0},
+        {"mois": "Septembre", "kg_moyen": 142.0},
+        {"mois": "Octobre", "kg_moyen": 130.0},
+        {"mois": "Novembre", "kg_moyen": 118.0},
+        {"mois": "Decembre", "kg_moyen": 112.0}
+      ]
+    },
+    {
+      "id": 3,
+      "nom": "Zone Peche Ouest",
+      "latitude": -19.0000,
+      "longitude": 43.0000,
+      "cout_carburant_litres": 15,
+      "capture_attendue_kg": 60.0,
+      "especes_principales": ["Sardine", "Crevette", "Capitaine"],
+      "saison_optimale": ["Mars", "Avril", "Octobre", "Novembre"],
+      "profondeur_metres": 50,
+      "distance_port_morondava_km": 95,
+      "disponible": true,
+      "historique_captures": [
+        {"mois": "Janvier", "kg_moyen": 45.0},
+        {"mois": "Fevrier", "kg_moyen": 52.0},
+        {"mois": "Mars", "kg_moyen": 65.0},
+        {"mois": "Avril", "kg_moyen": 70.0},
+        {"mois": "Mai", "kg_moyen": 62.0},
+        {"mois": "Juin", "kg_moyen": 55.0},
+        {"mois": "Juillet", "kg_moyen": 50.0},
+        {"mois": "Aout", "kg_moyen": 52.0},
+        {"mois": "Septembre", "kg_moyen": 58.0},
+        {"mois": "Octobre", "kg_moyen": 68.0},
+        {"mois": "Novembre", "kg_moyen": 66.0},
+        {"mois": "Decembre", "kg_moyen": 54.0}
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "Zone Peche Sud",
+      "latitude": -24.0000,
+      "longitude": 44.5000,
+      "cout_carburant_litres": 40,
+      "capture_attendue_kg": 120.0,
+      "especes_principales": ["Thon", "Espadon", "Marlin"],
+      "saison_optimale": ["Septembre", "Octobre", "Novembre"],
+      "profondeur_metres": 300,
+      "distance_port_toliara_km": 85,
+      "disponible": true,
+      "historique_captures": [
+        {"mois": "Janvier", "kg_moyen": 90.0},
+        {"mois": "Fevrier", "kg_moyen": 95.0},
+        {"mois": "Mars", "kg_moyen": 100.0},
+        {"mois": "Avril", "kg_moyen": 105.0},
+        {"mois": "Mai", "kg_moyen": 110.0},
+        {"mois": "Juin", "kg_moyen": 108.0},
+        {"mois": "Juillet", "kg_moyen": 112.0},
+        {"mois": "Aout", "kg_moyen": 115.0},
+        {"mois": "Septembre", "kg_moyen": 130.0},
+        {"mois": "Octobre", "kg_moyen": 128.0},
+        {"mois": "Novembre", "kg_moyen": 125.0},
+        {"mois": "Decembre", "kg_moyen": 98.0}
+      ]
+    },
+    {
+      "id": 5,
+      "nom": "Zone Peche Centre Est",
+      "latitude": -18.5000,
+      "longitude": 51.0000,
+      "cout_carburant_litres": 25,
+      "capture_attendue_kg": 95.0,
+      "especes_principales": ["Merou", "Thon", "Daurade"],
+      "saison_optimale": ["Mai", "Juin", "Juillet"],
+      "profondeur_metres": 150,
+      "distance_port_toamasina_km": 135,
+      "disponible": true,
+      "historique_captures": [
+        {"mois": "Janvier", "kg_moyen": 80.0},
+        {"mois": "Fevrier", "kg_moyen": 85.0},
+        {"mois": "Mars", "kg_moyen": 90.0},
+        {"mois": "Avril", "kg_moyen": 92.0},
+        {"mois": "Mai", "kg_moyen": 100.0},
+        {"mois": "Juin", "kg_moyen": 105.0},
+        {"mois": "Juillet", "kg_moyen": 102.0},
+        {"mois": "Aout", "kg_moyen": 96.0},
+        {"mois": "Septembre", "kg_moyen": 90.0},
+        {"mois": "Octobre", "kg_moyen": 85.0},
+        {"mois": "Novembre", "kg_moyen": 82.0},
+        {"mois": "Decembre", "kg_moyen": 83.0}
+      ]
+    }
+  ],
+  "graphe_maritime": {
+    "noeuds": [
+      {"id": 1, "nom": "Port Toamasina",  "lat": -18.1477, "lon": 49.4022, "type": "port"},
+      {"id": 2, "nom": "Port Mahajanga",  "lat": -15.7166, "lon": 46.3167, "type": "port"},
+      {"id": 3, "nom": "Nosy Be",         "lat": -13.3333, "lon": 48.2667, "type": "port"},
+      {"id": 4, "nom": "Port Toliara",    "lat": -23.3500, "lon": 43.6667, "type": "port"},
+      {"id": 5, "nom": "Morondava",       "lat": -20.2833, "lon": 44.2833, "type": "port"},
+      {"id": 6, "nom": "Zone Est 1",      "lat": -17.5000, "lon": 50.5000, "type": "zone"},
+      {"id": 7, "nom": "Zone Nord",       "lat": -12.0000, "lon": 49.0000, "type": "zone"},
+      {"id": 8, "nom": "Zone Ouest",      "lat": -19.0000, "lon": 43.0000, "type": "zone"}
+    ],
+    "aretes": [
+      {"source": 1, "dest": 6, "km": 78},
+      {"source": 1, "dest": 2, "km": 892},
+      {"source": 2, "dest": 3, "km": 312},
+      {"source": 2, "dest": 7, "km": 418},
+      {"source": 3, "dest": 7, "km": 156},
+      {"source": 4, "dest": 5, "km": 342},
+      {"source": 4, "dest": 8, "km": 95},
+      {"source": 5, "dest": 8, "km": 112},
+      {"source": 5, "dest": 2, "km": 524}
+    ]
+  },
+  "statistiques_globales": {
+    "total_captures_kg": 2847.5,
+    "espece_dominante": "Thon",
+    "zone_plus_productive": "Zone Peche Nord",
+    "mois_pic": "Juillet",
+    "nb_sorties_total": 100,
+    "pecheurs_actifs": 5
+  }
+}

@@ -1,13 +1,12 @@
 package servlet;
 
-import dao.UtilisateurDAO;
-import dao.PecheurDAO;
+import dao.DBConnection;
 import model.Utilisateur;
 import model.Pecheur;
 import java.io.IOException;
+import java.sql.*;
 
 import javax.servlet.ServletException;
-import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
@@ -22,17 +21,51 @@ public class InscriptionServlet extends HttpServlet {
         String cin      = req.getParameter("cin");
         String tel      = req.getParameter("telephone");
 
-        Utilisateur u = new Utilisateur(0, username, password, "pecheur");
-        UtilisateurDAO uDao = new UtilisateurDAO();
-        boolean ok = uDao.inscrire(u);
+        try (Connection con = DBConnection.getConnection()) {
+            con.setAutoCommit(false); // Transaction
 
-        if (ok) {
-            Pecheur p = new Pecheur(0, nom, cin, tel);
-            new PecheurDAO().ajouter(p);
+            // 1. Insérer le pêcheur
+            int idPecheur = -1;
+            String sqlP = "INSERT INTO Pecheur(nom, CIN, telephone) " +
+                          "VALUES(?,?,?)";
+            try (PreparedStatement ps = con.prepareStatement(
+                    sqlP, Statement.RETURN_GENERATED_KEYS)) {
+                ps.setString(1, nom);
+                ps.setString(2, cin);
+                ps.setString(3, tel);
+                ps.executeUpdate();
+                ResultSet rs = ps.getGeneratedKeys();
+                if (rs.next()) idPecheur = rs.getInt(1);
+            }
+
+            System.out.println(
+                "[Inscription] Pêcheur créé idPecheur=" + idPecheur);
+
+            // 2. Insérer l'utilisateur avec idPecheur
+            String sqlU = "INSERT INTO Utilisateur" +
+                          "(username, password, role, idPecheur) " +
+                          "VALUES(?,?,?,?)";
+            try (PreparedStatement ps = con.prepareStatement(sqlU)) {
+                ps.setString(1, username);
+                ps.setString(2, password);
+                ps.setString(3, "pecheur");
+                ps.setInt(4, idPecheur);
+                ps.executeUpdate();
+            }
+
+            con.commit(); // Valider la transaction
+            System.out.println(
+                "[Inscription] Utilisateur créé username=" + username
+                + " idPecheur=" + idPecheur);
+
             res.sendRedirect("login.jsp?inscription=ok");
-        } else {
-            req.setAttribute("erreur", "Erreur lors de l'inscription");
-            req.getRequestDispatcher("inscription.jsp").forward(req, res);
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+            req.setAttribute("erreur",
+                "Erreur lors de l'inscription : " + e.getMessage());
+            req.getRequestDispatcher("inscription.jsp")
+               .forward(req, res);
         }
     }
 

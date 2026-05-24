@@ -5,6 +5,8 @@ import dao.BateauDAO;
 import model.PositionGPS;
 import model.Bateau;
 import model.Utilisateur;
+import service.AlgorithmeService;
+
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -66,6 +68,14 @@ public class GPSServlet extends HttpServlet {
 
         PositionGPS pos = new PositionGPS(0, idBateau, latitude, longitude, null);
         new PositionGPSDAO().enregistrer(pos);
+        
+     // Après enregistrement en BDD, mettre à jour le cache O(1)
+        AlgorithmeService algoService = new AlgorithmeService();
+        algoService.mettreAJourCacheGPS(idBateau, latitude, longitude);
+
+        // Log pour la démo (exigé par le cahier des normes)
+        System.out.println("[GPS] Cache mis à jour : bateau #"
+            + idBateau + " → " + latitude + "," + longitude);
 
         res.setContentType("application/json");
         res.getWriter().write("{\"status\":\"ok\"}");
