@@ -24,7 +24,7 @@ public class InscriptionServlet extends HttpServlet {
         try (Connection con = DBConnection.getConnection()) {
             con.setAutoCommit(false); // Transaction
 
-            // 1. Insérer le pêcheur
+            
             int idPecheur = -1;
             String sqlP = "INSERT INTO Pecheur(nom, CIN, telephone) " +
                           "VALUES(?,?,?)";
@@ -41,7 +41,7 @@ public class InscriptionServlet extends HttpServlet {
             System.out.println(
                 "[Inscription] Pêcheur créé idPecheur=" + idPecheur);
 
-            // 2. Insérer l'utilisateur avec idPecheur
+            
             String sqlU = "INSERT INTO Utilisateur" +
                           "(username, password, role, idPecheur) " +
                           "VALUES(?,?,?,?)";
@@ -53,7 +53,7 @@ public class InscriptionServlet extends HttpServlet {
                 ps.executeUpdate();
             }
 
-            con.commit(); // Valider la transaction
+            con.commit(); // Valider transaction
             System.out.println(
                 "[Inscription] Utilisateur créé username=" + username
                 + " idPecheur=" + idPecheur);

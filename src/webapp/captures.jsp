@@ -23,11 +23,9 @@
   <a href="#" class="navbar-brand">BlueOcean</a>
   <div class="navbar-links">
     <% if (isAdmin) { %>
-		<a href="route"   class="nav-link"><img alt="" src="cheminee-de-la-maison.png"> Accueil</a>
+		<a href="dashboard_admin.jsp"   class="nav-link"><img alt="" src="cheminee-de-la-maison.png"> Accueil</a>
       	<a href="gps"         class="nav-link" > <img alt="" src="marqueur-de-carte.png"> GPS</a>
 	    <a href="meteo"       class="nav-link"><img alt="" src="nuages-soleil.png"> Meteo</a>    
-	    <a href="route"   class="nav-link"><img alt="" src="suivi-de-localisation-sur-la-carte.png"> Route</a>
-	    <a href="signalement" class="nav-link"><img alt="" src="statistiques.png"> Planning</a> 	
 	    <a href="signalement" class="nav-link"><img alt="" src="avertissement.png"> Signalement</a>
 	
 	<% } else { %>

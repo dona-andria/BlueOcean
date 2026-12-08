@@ -74,12 +74,6 @@
 	  <p>Calculer la route la plus sure vers une zone de peche (Dijkstra)</p>
 	  <span class="menu-card-arrow">→</span>
 	</a>
-	<a href="algorithmes" class="menu-card fade-in fade-in-4">
-	    <div class="menu-icon-wrap"><span>🧮</span></div>
-	    <h3>Algorithmes</h3>
-	    <p>Route maritime optimale et planning de peche intelligent</p>
-	    <span class="menu-card-arrow">→</span>
-	</a>
 
 	<a href="planning" class="menu-card fade-in fade-in-4">
 	  <div class="menu-icon-wrap"><span> <img alt="" src="evolution.png" width=24px></span></div>

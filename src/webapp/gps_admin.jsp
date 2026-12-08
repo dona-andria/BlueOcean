@@ -57,10 +57,8 @@
     <strong>🌊 BlueOcean — Administration</strong>
     <div>
         <a href="dashboard_admin.jsp" class="nav-link">  <img alt="" src="cheminee-de-la-maison.png"> Accueil</a>
-    	<a href="captures" class="nav-link"><img alt="" src="voilier.png"> Bateau</a>	
+    	<a href="captures" class="nav-link"><img alt="" src="poisson.png"> Captures</a>	
 	    <a href="meteo"       class="nav-link"><img alt="" src="nuages-soleil.png"> Meteo</a>
-      	<a href="route"   class="nav-link"><img alt="" src="suivi-de-localisation-sur-la-carte.png"> Route</a>
-      	<a href="planning" class="nav-link"><img alt="" src="statistiques.png">Planning</a>
 	    <a href="signalement" class="nav-link"><img alt="" src="avertissement-triangulaire.png"> Signalements</a>
         <a href="logout">Déconnexion</a>
     </div>

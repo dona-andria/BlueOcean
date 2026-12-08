@@ -34,7 +34,6 @@ public class GPSServlet extends HttpServlet {
 	    PositionGPSDAO posDAO = new PositionGPSDAO();
 
 	    if ("admin".equals(role)) {
-	        // Admin : récupérer tous les bateaux + leur dernière position
 	        List<Bateau> tousLesBateaux = bateauDAO.listerTous();
 	        List<Map<String, Object>> bateauxAvecPosition = new ArrayList<>();
 
@@ -50,7 +49,7 @@ public class GPSServlet extends HttpServlet {
 	        req.setAttribute("role", role);
 	        req.getRequestDispatcher("gps_admin.jsp").forward(req, res);
 	    } else {
-	        // Pêcheur : afficher ses bateaux
+	        //  afficher bateaux
 	        Integer idPecheur = (Integer) session.getAttribute("idPecheur");
 	        List<Bateau> bateaux = idPecheur != null
 	            ? bateauDAO.listerParPecheur(idPecheur)
@@ -69,11 +68,11 @@ public class GPSServlet extends HttpServlet {
         PositionGPS pos = new PositionGPS(0, idBateau, latitude, longitude, null);
         new PositionGPSDAO().enregistrer(pos);
         
-     // Après enregistrement en BDD, mettre à jour le cache O(1)
+     // Après enregistrement, mettre à jour le cache O(1)
         AlgorithmeService algoService = new AlgorithmeService();
         algoService.mettreAJourCacheGPS(idBateau, latitude, longitude);
 
-        // Log pour la démo (exigé par le cahier des normes)
+        // demo 
         System.out.println("[GPS] Cache mis à jour : bateau #"
             + idBateau + " → " + latitude + "," + longitude);
 

@@ -30,11 +30,8 @@
   <a href="dashboard_admin.jsp" class="navbar-brand">BlueOcean Admin</a>
   <div class="navbar-links">
     	<a href="gps"         class="nav-link" > <img alt="" src="marqueur-de-carte.png"> GPS</a>
-    	<a href="captures" class="nav-link"><img alt="" src="voilier.png"> Bateau</a>	
+    	<a href="captures" class="nav-link"><img alt="" src="voilier.png"> Captures</a>	
 	    <a href="meteo"       class="nav-link"><img alt="" src="nuages-soleil.png"> Meteo</a>
-      	<a href="route"   class="nav-link"><img alt="" src="suivi-de-localisation-sur-la-carte.png"> Route</a>
-      	<a href="algorithmes" class="nav-link">🧮 <span>Algorithmes</span></a>
-      	<a href="planning" class="nav-link"><img alt="" src="statistiques.png">Planning</a>
 	    <a href="signalement" class="nav-link"><img alt="" src="avertissement-triangulaire.png"> Signalements</a>
     <a href="logout"      class="nav-link nav-logout">Deconnexion</a>
   </div>
@@ -50,22 +47,22 @@
   <!-- Stats -->
   <div class="stats-grid">
     <div class="stat-card fade-in fade-in-1">
-      <div class="stat-icon">👥</div>
+      <div class="stat-icon"><img alt="" src="connexion.png"width=24px></div>
       <div class="stat-number"><%= nbUsers %></div>
       <div class="stat-label">Utilisateurs</div>
     </div>
     <div class="stat-card fade-in fade-in-2">
-      <div class="stat-icon">⛵</div>
+      <div class="stat-icon"><img alt="" src="voilier(1).png"width=24p></div>
       <div class="stat-number"><%= nbBateaux %></div>
       <div class="stat-label">Bateaux</div>
     </div>
     <div class="stat-card fade-in fade-in-3">
-      <div class="stat-icon">🐟</div>
+      <div class="stat-icon"><img alt="" src="poisson(2).png"width=24p></div>
       <div class="stat-number"><%= nbCaptures %></div>
       <div class="stat-label">Captures</div>
     </div>
     <div class="stat-card fade-in fade-in-4">
-      <div class="stat-icon" style="background:#FEF2F2;">⚠️</div>
+      <div class="stat-icon" style="background:#FEF2F2;"><img alt="" src="danger.png"width=24px></div>
       <div class="stat-number" style="color:var(--danger);"><%= nbSig %></div>
       <div class="stat-label">Signalements</div>
     </div>
@@ -76,7 +73,7 @@
   <!-- Utilisateurs -->
   <div class="fade-in fade-in-2" style="margin-bottom:32px;">
     <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px;">
-      <h2 class="page-title" style="font-size:18px;">👥 Gestion des utilisateurs</h2>
+      <h2 class="page-title" style="font-size:18px;"><img alt="" src="connexion.png"width=24px> Gestion des utilisateurs</h2>
     </div>
     <div class="table-wrapper">
       <table class="data-table">
@@ -99,7 +96,7 @@
                 <input type="hidden" name="idUser" value="<%= u.getIdUser() %>"/>
                 <button class="btn btn-danger btn-sm"
                   onclick="return confirm('Supprimer <%= u.getUsername() %> ?')">
-                  🗑 Supprimer
+                  <img alt="" src="corbeille.png"width=24px> Supprimer
                 </button>
               </form>
             </td>
@@ -113,7 +110,7 @@
   <!-- Signalements -->
   <div class="fade-in fade-in-3">
     <div style="margin-bottom:16px;">
-      <h2 class="page-title" style="font-size:18px;">⚠️ Derniers signalements</h2>
+      <h2 class="page-title" style="font-size:18px;"><img alt="" src="danger.png"width=24px> Derniers signalements</h2>
     </div>
     <div class="table-wrapper">
       <% if (signalements.isEmpty()) { %>

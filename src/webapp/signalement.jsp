@@ -28,9 +28,7 @@
     	<a href="captures" class="nav-link"><img alt="" src="poisson.png"> Captures</a>
       	<a href="gps"         class="nav-link" > <img alt="" src="marqueur-de-carte.png"> GPS</a>
 	    <a href="meteo"       class="nav-link"><img alt="" src="nuages-soleil.png"> Meteo</a>
-      	<a href="route"   class="nav-link"><img alt="" src="suivi-de-localisation-sur-la-carte.png"> Route</a>
-	    <a href="signalement" class="nav-link"><img alt="" src="statistiques.png"> Planning</a>
-   
+      
     <% } else { %>
       	<a href="dashboard_pecheur.jsp" class="nav-link">  <img alt="" src="cheminee-de-la-maison.png"> Accueil</a>
         <a href="captures" class="nav-link"><img alt="" src="poisson.png"> Captures</a>
@@ -49,7 +47,7 @@
 <div class="container">
   <div class="page-header fade-in fade-in-1">
     <div class="breadcrumb">Accueil / Signalement</div>
-    <h1 class="page-title">⚠️ Signalement</h1>
+    <h1 class="page-title"><img alt="" src="danger.png" width=24PX> Signalement</h1>
     <p class="page-subtitle">Signalez un probleme ou un danger observe en mer</p>
   </div>
 

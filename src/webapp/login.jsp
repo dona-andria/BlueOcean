@@ -21,19 +21,19 @@
       <p>Plateforme numerique pour les pecheurs artisanaux de Madagascar. Suivi GPS, meteo en temps reel et gestion des captures.</p>
       <div class="login-features">
         <div class="login-feature">
-          <div class="login-feature-icon">📍</div>
+          <div class="login-feature-icon"><img alt="" src="carte.png" width=24px></div>
           <span>Suivi GPS de vos bateaux en temps reel</span>
         </div>
         <div class="login-feature">
-          <div class="login-feature-icon">🌦</div>
+          <div class="login-feature-icon"><img alt="" src="nuages-soleil.png" width=24px></div>
           <span>Alertes meteorologiques automatiques</span>
         </div>
         <div class="login-feature">
-          <div class="login-feature-icon">🐟</div>
+          <div class="login-feature-icon"><img alt="" src="poisson(1).png" width=24px></div>
           <span>Enregistrement et historique des captures</span>
         </div>
         <div class="login-feature">
-          <div class="login-feature-icon">⚠️</div>
+          <div class="login-feature-icon"><img alt="" src="danger.png" width=24px></div>
           <span>Signalement de problemes en mer</span>
         </div>
       </div>
@@ -43,7 +43,7 @@
   <!-- Droite : formulaire -->
   <div class="login-right">
     <div class="login-form-wrap">
-      <h2>Bon retour 👋</h2>
+      <h2>Bon retour <img alt="" src="vague.png" width=24px></h2>
       <p class="login-hint">Connectez-vous a votre compte BlueOcean</p>
 
       <% if (request.getAttribute("erreur") != null) { %>

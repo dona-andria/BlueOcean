@@ -38,7 +38,7 @@
 <div class="container">
   <div class="page-header fade-in fade-in-1">
     <div class="breadcrumb"><a href="dashboard_pecheur.jsp">Accueil</a> / GPS</div>
-    <h1 class="page-title">📍 Suivi GPS</h1>
+    <h1 class="page-title"><img alt="" src="marqueur-de-carte.png"> Suivi GPS</h1>
     <p class="page-subtitle">Cliquez sur la carte ou activez la geolocalisation pour enregistrer votre position</p>
   </div>
 
@@ -103,11 +103,11 @@ if (navigator.geolocation) {
     document.getElementById('lat').value = lat.toFixed(6);
     document.getElementById('lng').value = lng.toFixed(6);
     marker = L.marker([lat, lng]).addTo(map)
-      .bindPopup('<b>📍 Votre position</b>').openPopup();
+      .bindPopup('<b> Votre position</b>').openPopup();
     map.setView([lat, lng], 12);
   }, function() {
     document.getElementById('msg').innerHTML =
-      '<div class="alert alert-warning">⚠️ Geolocalisation non disponible — cliquez sur la carte</div>';
+      '<div class="alert alert-warning"> <img alt="" src="danger.png">Geolocalisation non disponible — cliquez sur la carte</div>';
   }, { enableHighAccuracy: true, timeout: 10000 });
 }
 
@@ -116,9 +116,9 @@ map.on('click', function(e) {
   document.getElementById('lat').value = lat;
   document.getElementById('lng').value = lng;
   if (marker) marker.setLatLng([lat, lng]);
-  else marker = L.marker([lat, lng]).addTo(map).bindPopup('📍 Position selectionnee').openPopup();
+  else marker = L.marker([lat, lng]).addTo(map).bindPopup('<img alt="" src="marqueur-de-carte.png"> Position selectionnee').openPopup();
   document.getElementById('msg').innerHTML =
-    '<div class="alert alert-info">📍 Position : ' + lat + ', ' + lng + '</div>';
+    '<div class="alert alert-info"><img alt="" src="marqueur-de-carte.png"> Position : ' + lat + ', ' + lng + '</div>';
 });
 
 function envoyerPosition() {
@@ -127,7 +127,7 @@ function envoyerPosition() {
   var lng = document.getElementById('lng').value;
   if (!lat || !lng) {
     document.getElementById('msg').innerHTML =
-      '<div class="alert alert-danger">❌ Cliquez sur la carte ou activez la geolocalisation.</div>';
+      '<div class="alert alert-danger"> Cliquez sur la carte ou activez la geolocalisation.</div>';
     return;
   }
   document.getElementById('msg').innerHTML = '<div class="alert alert-info">⏳ Envoi en cours...</div>';
@@ -139,8 +139,8 @@ function envoyerPosition() {
   .then(r => r.json())
   .then(data => {
     document.getElementById('msg').innerHTML = data.status === 'ok'
-      ? '<div class="alert alert-success">✅ Position enregistree avec succes !</div>'
-      : '<div class="alert alert-danger">❌ ' + (data.message || 'Erreur') + '</div>';
+      ? '<div class="alert alert-success"> Position enregistree avec succes !</div>'
+      : '<div class="alert alert-danger"> ' + (data.message || 'Erreur') + '</div>';
   })
   .catch(() => {
     document.getElementById('msg').innerHTML =
